@@ -1,0 +1,822 @@
+pydub library not available. OGG conversion will be disabled.
+pydub library not available. Audio conversion will be disabled.
+2026-01-27 17:23:18,924 - INFO - HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+2026-01-27 17:23:18,926 - INFO - Ollama connection successful. Available models: ["('models', [Model(model='llama3.2:3b', modified_at=datetime.datetime(2025, 12, 31, 18, 57, 52, 66871, tzinfo=TzInfo(+05:00)), digest='a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72', size=2019393189, details=ModelDetails(parent_model='', format='gguf', family='llama', families=['llama'], parameter_size='3.2B', quantization_level='Q4_K_M'))])"]
+2026-01-27 17:23:18,926 - INFO - AI Chat initialized successfully
+2026-01-27 17:23:18,939 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-01-27 17:23:18,939 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-01-27 17:23:18,939 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-01-27 17:23:18,939 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-01-27 17:23:18,940 - INFO - Added job "send_daily_word" to job store "default"
+2026-01-27 17:23:18,940 - INFO - Added job "send_daily_reminders" to job store "default"
+2026-01-27 17:23:18,940 - INFO - Added job "send_review_reminders" to job store "default"
+2026-01-27 17:23:18,940 - INFO - Added job "send_word_of_day_reminders" to job store "default"
+2026-01-27 17:23:18,940 - INFO - Scheduler started
+2026-01-27 17:23:18,940 - INFO - ✅ Bot started successfully (attempt 1)
+2026-01-27 17:23:18,940 - INFO - 📅 Bot will run continuously and restart automatically on errors
+2026-01-27 17:23:18,941 - INFO - Start polling
+2026-01-27 17:23:19,656 - INFO - Run polling for bot @NursEnglishBot id=8120786380 - 'NursEnglishBot'
+2026-01-27 17:23:20,695 - INFO - New user 989981526 - level test required
+2026-01-27 17:23:20,695 - INFO - Update id=824699091 is handled. Duration 843 ms by bot id=8120786380
+2026-01-27 17:23:20,696 - INFO - New user 1269125177 - level test required
+2026-01-27 17:23:20,696 - INFO - Update id=824699094 is handled. Duration 841 ms by bot id=8120786380
+2026-01-27 17:23:28,942 - INFO - Running job "send_daily_word (trigger: interval[1 day, 0:00:00], next run at: 2026-01-28 17:23:28 +05)" (scheduled at 2026-01-27 17:23:28.938421+05:00)
+2026-01-27 17:23:28,951 - INFO - Daily word job executed
+2026-01-27 17:23:28,952 - INFO - Job "send_daily_word (trigger: interval[1 day, 0:00:00], next run at: 2026-01-28 17:23:28 +05)" executed successfully
+2026-01-27 17:23:28,956 - INFO - Running job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 18:23:28 +05)" (scheduled at 2026-01-27 17:23:28.939735+05:00)
+2026-01-27 17:23:28,960 - INFO - Sent daily reminders to 0 users
+2026-01-27 17:23:28,967 - INFO - Job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 18:23:28 +05)" executed successfully
+2026-01-27 17:23:28,967 - INFO - Running job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 18:23:28 +05)" (scheduled at 2026-01-27 17:23:28.939831+05:00)
+2026-01-27 17:23:28,970 - INFO - Sent review reminders to 0 users
+2026-01-27 17:23:28,970 - INFO - Job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 18:23:28 +05)" executed successfully
+2026-01-27 17:23:28,971 - INFO - Running job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 18:23:28 +05)" (scheduled at 2026-01-27 17:23:28.939889+05:00)
+2026-01-27 17:23:28,972 - INFO - Sent word of day to 0 users
+2026-01-27 17:23:28,972 - INFO - Job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 18:23:28 +05)" executed successfully
+2026-01-27 17:23:32,323 - INFO - User 1269125177 starting level test
+2026-01-27 17:23:32,554 - INFO - Total questions loaded: 30
+2026-01-27 17:23:32,554 - INFO - Showing question 1/30: What is the correct form? 'I ___ a student.'...
+2026-01-27 17:23:32,739 - INFO - Update id=824699095 is handled. Duration 418 ms by bot id=8120786380
+2026-01-27 17:23:34,490 - INFO - Update id=824699096 is handled. Duration 329 ms by bot id=8120786380
+2026-01-27 17:23:35,797 - INFO - Update id=824699097 is handled. Duration 476 ms by bot id=8120786380
+2026-01-27 17:23:37,047 - INFO - Update id=824699098 is handled. Duration 492 ms by bot id=8120786380
+2026-01-27 17:23:38,211 - INFO - Update id=824699099 is handled. Duration 535 ms by bot id=8120786380
+2026-01-27 17:23:39,513 - INFO - Update id=824699100 is handled. Duration 613 ms by bot id=8120786380
+2026-01-27 17:23:40,956 - INFO - Update id=824699101 is handled. Duration 516 ms by bot id=8120786380
+2026-01-27 17:23:43,577 - INFO - Update id=824699102 is handled. Duration 401 ms by bot id=8120786380
+2026-01-27 17:23:45,034 - INFO - Update id=824699103 is handled. Duration 396 ms by bot id=8120786380
+2026-01-27 17:23:46,395 - INFO - Update id=824699104 is handled. Duration 584 ms by bot id=8120786380
+2026-01-27 17:23:48,472 - INFO - Update id=824699105 is handled. Duration 400 ms by bot id=8120786380
+2026-01-27 17:23:49,621 - INFO - Update id=824699106 is handled. Duration 384 ms by bot id=8120786380
+2026-01-27 17:23:50,794 - INFO - Update id=824699107 is handled. Duration 530 ms by bot id=8120786380
+2026-01-27 17:23:51,852 - INFO - Update id=824699108 is handled. Duration 579 ms by bot id=8120786380
+2026-01-27 17:23:53,179 - INFO - Update id=824699109 is handled. Duration 865 ms by bot id=8120786380
+2026-01-27 17:23:55,012 - INFO - Update id=824699110 is handled. Duration 565 ms by bot id=8120786380
+2026-01-27 17:23:55,838 - INFO - Update id=824699111 is handled. Duration 560 ms by bot id=8120786380
+2026-01-27 17:23:56,831 - INFO - Update id=824699112 is handled. Duration 401 ms by bot id=8120786380
+2026-01-27 17:23:57,676 - INFO - Update id=824699113 is handled. Duration 355 ms by bot id=8120786380
+2026-01-27 17:23:58,489 - INFO - Update id=824699114 is handled. Duration 369 ms by bot id=8120786380
+2026-01-27 17:23:59,438 - INFO - Update id=824699115 is handled. Duration 542 ms by bot id=8120786380
+2026-01-27 17:24:00,994 - INFO - Update id=824699116 is handled. Duration 382 ms by bot id=8120786380
+2026-01-27 17:24:02,374 - INFO - Update id=824699117 is handled. Duration 730 ms by bot id=8120786380
+2026-01-27 17:24:03,644 - INFO - Update id=824699118 is handled. Duration 483 ms by bot id=8120786380
+2026-01-27 17:24:05,636 - INFO - Update id=824699119 is handled. Duration 478 ms by bot id=8120786380
+2026-01-27 17:24:07,072 - INFO - Update id=824699120 is handled. Duration 744 ms by bot id=8120786380
+2026-01-27 17:24:08,578 - INFO - Update id=824699121 is handled. Duration 416 ms by bot id=8120786380
+2026-01-27 17:24:10,011 - INFO - Update id=824699122 is handled. Duration 798 ms by bot id=8120786380
+2026-01-27 17:24:11,561 - INFO - Update id=824699123 is handled. Duration 560 ms by bot id=8120786380
+2026-01-27 17:24:13,189 - INFO - Update id=824699124 is handled. Duration 673 ms by bot id=8120786380
+2026-01-27 17:24:14,683 - INFO - Update id=824699125 is handled. Duration 521 ms by bot id=8120786380
+2026-01-27 17:24:17,711 - INFO - Update id=824699126 is handled. Duration 510 ms by bot id=8120786380
+2026-01-27 17:24:19,406 - INFO - [CHAT] User 1269125177 started chat - level: C1, topic: general
+2026-01-27 17:24:19,716 - INFO - Update id=824699127 is handled. Duration 492 ms by bot id=8120786380
+2026-01-27 17:24:37,536 - INFO - [CHAT] User 1269125177 sent message in chat state
+2026-01-27 17:24:37,538 - INFO - [CHAT] User 1269125177 - level: C1, topic: general
+2026-01-27 17:24:38,834 - INFO - Loading Whisper model: base
+2026-01-27 17:24:39,840 - INFO - Whisper model base loaded successfully
+2026-01-27 17:24:43,068 - INFO - Successfully transcribed voice message: It was a very hard thing, so it's been a while I d...
+2026-01-27 17:24:43,069 - INFO - [CHAT] User 1269125177 voice transcribed: It was a very hard thing, so it's been a while I d...
+2026-01-27 17:24:43,987 - INFO - [CHAT] User 1269125177 message: It was a very hard thing, so it's been a while I d...
+2026-01-27 17:24:44,217 - INFO - [CHAT] Generating response for user 1269125177...
+2026-01-27 17:25:06,105 - INFO - HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-01-27 17:25:14,046 - INFO - HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-01-27 17:25:14,049 - INFO - [CHAT] Response generated, success: True
+2026-01-27 17:25:14,055 - INFO - [CHAT] Sending response to user 1269125177
+2026-01-27 17:25:14,672 - INFO - [CHAT] Response sent successfully to user 1269125177, message_id: 710
+2026-01-27 17:25:30,944 - INFO - Successfully generated audio for text: It's wonderful to hear from you again! It feels li...
+2026-01-27 17:25:33,919 - INFO - Update id=824699128 is handled. Duration 56385 ms by bot id=8120786380
+2026-01-27 17:27:27,459 - INFO - [CHAT] User 1269125177 sent message in chat state
+2026-01-27 17:27:27,462 - INFO - [CHAT] User 1269125177 - level: C1, topic: general
+2026-01-27 17:27:31,596 - INFO - Successfully transcribed voice message: To be honest, it sounds pretty good. So lately I'v...
+2026-01-27 17:27:31,596 - INFO - [CHAT] User 1269125177 voice transcribed: To be honest, it sounds pretty good. So lately I'v...
+2026-01-27 17:27:31,994 - INFO - [CHAT] User 1269125177 message: To be honest, it sounds pretty good. So lately I'v...
+2026-01-27 17:27:32,160 - INFO - [CHAT] Generating response for user 1269125177...
+2026-01-27 17:27:49,892 - INFO - HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-01-27 17:27:58,647 - INFO - HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-01-27 17:27:58,653 - INFO - [CHAT] Response generated, success: True
+2026-01-27 17:27:58,664 - INFO - [CHAT] Sending response to user 1269125177
+2026-01-27 17:27:59,316 - INFO - [CHAT] Response sent successfully to user 1269125177, message_id: 715
+2026-01-27 17:28:14,722 - INFO - Successfully generated audio for text: It sounds like you've been keeping busy with your ...
+2026-01-27 17:28:18,841 - INFO - Update id=824699129 is handled. Duration 51407 ms by bot id=8120786380
+2026-01-27 17:30:13,551 - INFO - [CHAT] User 1269125177 sent message in chat state
+2026-01-27 17:30:13,552 - INFO - [CHAT] User 1269125177 - level: C1, topic: general
+2026-01-27 17:30:18,168 - INFO - Successfully transcribed voice message: Of course, I've got a lot of countries in my list....
+2026-01-27 17:30:18,170 - INFO - [CHAT] User 1269125177 voice transcribed: Of course, I've got a lot of countries in my list....
+2026-01-27 17:30:18,915 - INFO - [CHAT] User 1269125177 message: Of course, I've got a lot of countries in my list....
+2026-01-27 17:30:19,113 - INFO - [CHAT] Generating response for user 1269125177...
+2026-01-27 17:30:34,656 - INFO - HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-01-27 17:30:45,003 - INFO - HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-01-27 17:30:45,009 - INFO - [CHAT] Response generated, success: True
+2026-01-27 17:30:45,017 - INFO - [CHAT] Sending response to user 1269125177
+2026-01-27 17:30:45,689 - INFO - [CHAT] Response sent successfully to user 1269125177, message_id: 720
+2026-01-27 17:31:03,997 - INFO - Successfully generated audio for text: It sounds like you have a clear vision of your fut...
+2026-01-27 17:31:09,335 - INFO - Update id=824699130 is handled. Duration 55787 ms by bot id=8120786380
+2026-01-27 17:32:28,603 - INFO - [CHAT] User 1269125177 sent message in chat state
+2026-01-27 17:32:28,607 - INFO - [CHAT] User 1269125177 - level: C1, topic: general
+2026-01-27 17:32:34,146 - INFO - Successfully transcribed voice message: In my mind, I've got a lot of questions for you. T...
+2026-01-27 17:32:34,147 - INFO - [CHAT] User 1269125177 voice transcribed: In my mind, I've got a lot of questions for you. T...
+2026-01-27 17:32:34,576 - INFO - [CHAT] User 1269125177 message: In my mind, I've got a lot of questions for you. T...
+2026-01-27 17:32:34,776 - INFO - [CHAT] Generating response for user 1269125177...
+2026-01-27 17:32:49,951 - INFO - HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-01-27 17:33:02,173 - INFO - HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-01-27 17:33:02,180 - INFO - [CHAT] Response generated, success: True
+2026-01-27 17:33:02,184 - INFO - [CHAT] Sending response to user 1269125177
+2026-01-27 17:33:02,706 - INFO - [CHAT] Response sent successfully to user 1269125177, message_id: 725
+2026-01-27 17:33:21,853 - INFO - Successfully generated audio for text: I think working remotely in Malaysia or Bali would...
+2026-01-27 17:33:28,827 - INFO - Update id=824699131 is handled. Duration 60228 ms by bot id=8120786380
+2026-01-27 17:34:57,458 - INFO - [CHAT] User 1269125177 sent message in chat state
+2026-01-27 17:34:57,459 - INFO - [CHAT] User 1269125177 - level: C1, topic: general
+2026-01-27 17:35:00,876 - INFO - Successfully transcribed voice message: Very like one of my fantastic questions for you. T...
+2026-01-27 17:35:00,877 - INFO - [CHAT] User 1269125177 voice transcribed: Very like one of my fantastic questions for you. T...
+2026-01-27 17:35:01,543 - INFO - [CHAT] User 1269125177 message: Very like one of my fantastic questions for you. T...
+2026-01-27 17:35:01,953 - INFO - [CHAT] Generating response for user 1269125177...
+2026-01-27 17:35:15,696 - INFO - HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-01-27 17:35:27,775 - INFO - HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-01-27 17:35:27,778 - INFO - [CHAT] Response generated, success: True
+2026-01-27 17:35:27,784 - INFO - [CHAT] Sending response to user 1269125177
+2026-01-27 17:35:28,443 - INFO - [CHAT] Response sent successfully to user 1269125177, message_id: 730
+2026-01-27 17:35:48,352 - INFO - Successfully generated audio for text: What a fascinating and nuanced question! It's grea...
+2026-01-27 17:35:54,116 - INFO - Update id=824699132 is handled. Duration 56570 ms by bot id=8120786380
+2026-01-27 17:35:56,278 - INFO - Update id=824699133 is handled. Duration 445 ms by bot id=8120786380
+2026-01-27 17:36:08,394 - INFO - Update id=824699134 is handled. Duration 554 ms by bot id=8120786380
+2026-01-27 17:36:10,912 - INFO - [STUDY_NEW] User 1269125177 пытается учить новые слова
+2026-01-27 17:36:10,924 - INFO - [STUDY_NEW] User 1269125177 daily new words count: 0/20
+2026-01-27 17:36:11,204 - INFO - Update id=824699135 is handled. Duration 538 ms by bot id=8120786380
+2026-01-27 17:36:46,430 - INFO - Update id=824699136 is handled. Duration 586 ms by bot id=8120786380
+2026-01-27 17:37:02,566 - INFO - Update id=824699137 is handled. Duration 969 ms by bot id=8120786380
+2026-01-27 17:37:11,270 - INFO - Update id=824699138 is handled. Duration 395 ms by bot id=8120786380
+2026-01-27 17:37:12,880 - INFO - Update id=824699139 is handled. Duration 391 ms by bot id=8120786380
+2026-01-27 17:37:15,082 - INFO - [STUDY_NEW] User 1269125177 пытается учить новые слова
+2026-01-27 17:37:15,089 - INFO - [STUDY_NEW] User 1269125177 daily new words count: 2/20
+2026-01-27 17:37:15,095 - WARNING - [STUDY_NEW] User 1269125177 не получил новых слов. daily_count=2, limit=20
+2026-01-27 17:37:15,097 - INFO - [STUDY_NEW] User 1269125177 диагностика: level=C1, category=general
+2026-01-27 17:37:15,125 - INFO - [STUDY_NEW] User 1269125177 статистика: level_words=5, learned=5, remaining=0
+2026-01-27 17:37:15,529 - INFO - Update id=824699140 is handled. Duration 673 ms by bot id=8120786380
+2026-01-27 17:37:21,064 - INFO - Update id=824699141 is handled. Duration 597 ms by bot id=8120786380
+2026-01-27 17:37:23,738 - INFO - Update id=824699142 is handled. Duration 426 ms by bot id=8120786380
+2026-01-27 17:37:29,033 - INFO - Update id=824699143 is handled. Duration 883 ms by bot id=8120786380
+2026-01-27 17:37:34,822 - INFO - Update id=824699144 is handled. Duration 656 ms by bot id=8120786380
+2026-01-27 17:37:39,774 - INFO - Update id=824699145 is handled. Duration 1060 ms by bot id=8120786380
+2026-01-27 17:37:41,543 - INFO - Update id=824699146 is handled. Duration 706 ms by bot id=8120786380
+2026-01-27 17:37:43,555 - INFO - Update id=824699147 is handled. Duration 754 ms by bot id=8120786380
+2026-01-27 17:37:45,628 - INFO - Update id=824699148 is handled. Duration 375 ms by bot id=8120786380
+2026-01-27 17:37:48,414 - INFO - Update id=824699149 is handled. Duration 690 ms by bot id=8120786380
+2026-01-27 17:37:53,143 - INFO - Update id=824699150 is handled. Duration 389 ms by bot id=8120786380
+2026-01-27 17:37:55,903 - INFO - Update id=824699151 is handled. Duration 550 ms by bot id=8120786380
+2026-01-27 17:37:58,982 - INFO - Update id=824699152 is handled. Duration 380 ms by bot id=8120786380
+2026-01-27 17:38:03,908 - INFO - Update id=824699153 is handled. Duration 443 ms by bot id=8120786380
+2026-01-27 17:38:06,511 - INFO - Update id=824699154 is handled. Duration 519 ms by bot id=8120786380
+2026-01-27 17:38:08,429 - INFO - Update id=824699155 is handled. Duration 669 ms by bot id=8120786380
+2026-01-27 17:38:11,282 - INFO - Update id=824699156 is handled. Duration 489 ms by bot id=8120786380
+2026-01-27 17:38:13,426 - INFO - Update id=824699157 is handled. Duration 395 ms by bot id=8120786380
+2026-01-27 18:07:08,960 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-01-27 18:07:09,001 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8120786380)
+2026-01-27 18:07:22,247 - INFO - Connection established (tryings = 1, bot id = 8120786380)
+2026-01-27 18:21:05,578 - INFO - User 989981526 starting level test
+2026-01-27 18:21:06,711 - INFO - Total questions loaded: 30
+2026-01-27 18:21:06,713 - INFO - Showing question 1/30: What is the correct form? 'I ___ a student.'...
+2026-01-27 18:21:07,000 - INFO - Update id=824699158 is handled. Duration 1434 ms by bot id=8120786380
+2026-01-27 18:23:28,972 - INFO - Running job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 19:23:28 +05)" (scheduled at 2026-01-27 18:23:28.939735+05:00)
+2026-01-27 18:23:28,983 - INFO - Sent daily reminders to 0 users
+2026-01-27 18:23:28,984 - INFO - Job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 19:23:28 +05)" executed successfully
+2026-01-27 18:23:28,984 - INFO - Running job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 19:23:28 +05)" (scheduled at 2026-01-27 18:23:28.939831+05:00)
+2026-01-27 18:23:28,985 - INFO - Sent review reminders to 0 users
+2026-01-27 18:23:28,985 - INFO - Job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 19:23:28 +05)" executed successfully
+2026-01-27 18:23:28,985 - INFO - Running job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 19:23:28 +05)" (scheduled at 2026-01-27 18:23:28.939889+05:00)
+2026-01-27 18:23:28,987 - INFO - Sent word of day to 0 users
+2026-01-27 18:23:28,987 - INFO - Job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 19:23:28 +05)" executed successfully
+2026-01-27 18:51:54,142 - INFO - Update id=824699159 is handled. Duration 724 ms by bot id=8120786380
+2026-01-27 18:51:56,244 - INFO - Update id=824699160 is handled. Duration 521 ms by bot id=8120786380
+2026-01-27 18:52:01,545 - INFO - [CHAT] User 1269125177 started chat - level: C1, topic: general
+2026-01-27 18:52:01,789 - INFO - Update id=824699161 is handled. Duration 521 ms by bot id=8120786380
+2026-01-27 18:52:20,811 - INFO - [CHAT] User 1269125177 sent message in chat state
+2026-01-27 18:52:20,813 - INFO - [CHAT] User 1269125177 - level: C1, topic: general
+2026-01-27 18:52:25,343 - INFO - Successfully transcribed voice message: Hey, what's up? How are you doing, my brother? It'...
+2026-01-27 18:52:25,346 - INFO - [CHAT] User 1269125177 voice transcribed: Hey, what's up? How are you doing, my brother? It'...
+2026-01-27 18:52:25,670 - INFO - [CHAT] User 1269125177 message: Hey, what's up? How are you doing, my brother? It'...
+2026-01-27 18:52:25,868 - INFO - [CHAT] Generating response for user 1269125177...
+2026-01-27 18:52:38,793 - INFO - HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-01-27 18:52:50,713 - INFO - HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2026-01-27 18:52:50,722 - INFO - [CHAT] Response generated, success: True
+2026-01-27 18:52:50,727 - INFO - [CHAT] Sending response to user 1269125177
+2026-01-27 18:52:51,378 - INFO - [CHAT] Response sent successfully to user 1269125177, message_id: 735
+2026-01-27 18:53:06,968 - INFO - Successfully generated audio for text: It's great to hear from you again! I've missed our...
+2026-01-27 18:53:10,005 - INFO - Update id=824699162 is handled. Duration 49196 ms by bot id=8120786380
+2026-01-27 18:53:22,528 - INFO - Update id=824699163 is handled. Duration 394 ms by bot id=8120786380
+2026-01-27 18:53:24,888 - INFO - [STUDY_NEW] User 1269125177 пытается учить новые слова
+2026-01-27 18:53:24,895 - INFO - [STUDY_NEW] User 1269125177 daily new words count: 2/20
+2026-01-27 18:53:24,901 - WARNING - [STUDY_NEW] User 1269125177 не получил новых слов. daily_count=2, limit=20
+2026-01-27 18:53:24,903 - INFO - [STUDY_NEW] User 1269125177 диагностика: level=C1, category=general
+2026-01-27 18:53:24,924 - INFO - [STUDY_NEW] User 1269125177 статистика: level_words=5, learned=5, remaining=0
+2026-01-27 18:53:25,276 - INFO - Update id=824699164 is handled. Duration 663 ms by bot id=8120786380
+2026-01-27 18:53:28,046 - INFO - Update id=824699165 is handled. Duration 358 ms by bot id=8120786380
+2026-01-27 18:55:37,222 - INFO - Update id=824699166 is handled. Duration 356 ms by bot id=8120786380
+2026-01-27 18:55:43,209 - INFO - Update id=824699167 is handled. Duration 960 ms by bot id=8120786380
+2026-01-27 19:23:28,962 - INFO - Running job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 20:23:28 +05)" (scheduled at 2026-01-27 19:23:28.939735+05:00)
+2026-01-27 19:23:28,979 - INFO - Sent daily reminders to 0 users
+2026-01-27 19:23:28,979 - INFO - Job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 20:23:28 +05)" executed successfully
+2026-01-27 19:23:28,980 - INFO - Running job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 20:23:28 +05)" (scheduled at 2026-01-27 19:23:28.939831+05:00)
+2026-01-27 19:23:28,982 - INFO - Sent review reminders to 0 users
+2026-01-27 19:23:28,982 - INFO - Job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 20:23:28 +05)" executed successfully
+2026-01-27 19:23:28,982 - INFO - Running job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 20:23:28 +05)" (scheduled at 2026-01-27 19:23:28.939889+05:00)
+2026-01-27 19:23:28,984 - INFO - Sent word of day to 0 users
+2026-01-27 19:23:28,984 - INFO - Job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 20:23:28 +05)" executed successfully
+2026-01-27 19:40:22,096 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-01-27 19:40:22,112 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8120786380)
+2026-01-27 19:40:23,137 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-01-27 19:40:23,137 - WARNING - Sleep for 1.378462 seconds and try again... (tryings = 1, bot id = 8120786380)
+2026-01-27 19:40:24,524 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-01-27 19:40:24,524 - WARNING - Sleep for 1.829545 seconds and try again... (tryings = 2, bot id = 8120786380)
+2026-01-27 19:40:26,359 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-01-27 19:40:26,359 - WARNING - Sleep for 2.523731 seconds and try again... (tryings = 3, bot id = 8120786380)
+2026-01-27 19:40:28,888 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-01-27 19:40:28,888 - WARNING - Sleep for 3.106229 seconds and try again... (tryings = 4, bot id = 8120786380)
+2026-01-27 19:40:32,002 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-01-27 19:40:32,003 - WARNING - Sleep for 3.869031 seconds and try again... (tryings = 5, bot id = 8120786380)
+2026-01-27 19:40:35,876 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-01-27 19:40:35,877 - WARNING - Sleep for 4.949504 seconds and try again... (tryings = 6, bot id = 8120786380)
+2026-01-27 19:40:40,840 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-01-27 19:40:40,842 - WARNING - Sleep for 4.878721 seconds and try again... (tryings = 7, bot id = 8120786380)
+2026-01-27 19:40:45,727 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-01-27 19:40:45,728 - WARNING - Sleep for 5.031702 seconds and try again... (tryings = 8, bot id = 8120786380)
+2026-01-27 19:40:50,772 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-01-27 19:40:50,774 - WARNING - Sleep for 4.961259 seconds and try again... (tryings = 9, bot id = 8120786380)
+2026-01-27 19:40:55,741 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-01-27 19:40:55,742 - WARNING - Sleep for 4.934691 seconds and try again... (tryings = 10, bot id = 8120786380)
+2026-01-27 19:41:00,684 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-01-27 19:41:00,685 - WARNING - Sleep for 5.072143 seconds and try again... (tryings = 11, bot id = 8120786380)
+2026-01-27 19:41:05,762 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-01-27 19:41:05,762 - WARNING - Sleep for 5.019070 seconds and try again... (tryings = 12, bot id = 8120786380)
+2026-01-27 19:41:10,787 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-01-27 19:41:10,788 - WARNING - Sleep for 4.909487 seconds and try again... (tryings = 13, bot id = 8120786380)
+2026-01-27 19:41:15,701 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-01-27 19:41:15,702 - WARNING - Sleep for 4.894813 seconds and try again... (tryings = 14, bot id = 8120786380)
+2026-01-27 19:41:20,609 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-01-27 19:41:20,610 - WARNING - Sleep for 4.908566 seconds and try again... (tryings = 15, bot id = 8120786380)
+2026-01-27 19:41:25,529 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-01-27 19:41:25,530 - WARNING - Sleep for 4.923717 seconds and try again... (tryings = 16, bot id = 8120786380)
+2026-01-27 19:41:41,044 - INFO - Connection established (tryings = 17, bot id = 8120786380)
+2026-01-27 20:23:29,088 - INFO - Running job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 21:23:28 +05)" (scheduled at 2026-01-27 20:23:28.939735+05:00)
+2026-01-27 20:23:29,107 - INFO - Sent daily reminders to 0 users
+2026-01-27 20:23:29,107 - INFO - Job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 21:23:28 +05)" executed successfully
+2026-01-27 20:23:29,109 - INFO - Running job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 21:23:28 +05)" (scheduled at 2026-01-27 20:23:28.939831+05:00)
+2026-01-27 20:23:29,110 - INFO - Sent review reminders to 0 users
+2026-01-27 20:23:29,110 - INFO - Job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 21:23:28 +05)" executed successfully
+2026-01-27 20:23:29,111 - INFO - Running job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 21:23:28 +05)" (scheduled at 2026-01-27 20:23:28.939889+05:00)
+2026-01-27 20:23:29,112 - INFO - Sent word of day to 0 users
+2026-01-27 20:23:29,112 - INFO - Job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 21:23:28 +05)" executed successfully
+2026-01-27 20:30:59,488 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-01-27 20:30:59,492 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8120786380)
+2026-01-27 20:31:10,968 - INFO - Connection established (tryings = 1, bot id = 8120786380)
+2026-01-27 21:12:03,920 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-01-27 21:12:03,936 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8120786380)
+2026-01-27 21:12:04,971 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-01-27 21:12:04,971 - WARNING - Sleep for 1.420717 seconds and try again... (tryings = 1, bot id = 8120786380)
+2026-01-27 21:12:06,399 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-01-27 21:12:06,400 - WARNING - Sleep for 1.997995 seconds and try again... (tryings = 2, bot id = 8120786380)
+2026-01-27 21:12:08,407 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-01-27 21:12:08,408 - WARNING - Sleep for 2.531637 seconds and try again... (tryings = 3, bot id = 8120786380)
+2026-01-27 21:27:25,649 - WARNING - Run time of job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 22:23:28 +05)" was missed by 0:03:56.709419
+2026-01-27 21:27:25,650 - WARNING - Run time of job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 22:23:28 +05)" was missed by 0:03:56.710163
+2026-01-27 21:27:25,650 - WARNING - Run time of job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 22:23:28 +05)" was missed by 0:03:56.710320
+2026-01-27 21:27:25,650 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-01-27 21:27:25,650 - WARNING - Sleep for 3.223896 seconds and try again... (tryings = 4, bot id = 8120786380)
+2026-01-27 21:27:28,885 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-01-27 21:27:28,886 - WARNING - Sleep for 4.149901 seconds and try again... (tryings = 5, bot id = 8120786380)
+2026-01-27 21:44:40,831 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-01-27 21:44:40,833 - WARNING - Sleep for 5.171524 seconds and try again... (tryings = 6, bot id = 8120786380)
+2026-01-27 22:02:38,718 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-01-27 22:02:38,719 - WARNING - Sleep for 4.921511 seconds and try again... (tryings = 7, bot id = 8120786380)
+2026-01-27 22:17:52,380 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-01-27 22:17:52,382 - WARNING - Sleep for 5.078199 seconds and try again... (tryings = 8, bot id = 8120786380)
+2026-01-27 22:35:32,208 - WARNING - Run time of job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 23:23:28 +05)" was missed by 0:12:03.268902
+2026-01-27 22:35:32,209 - WARNING - Run time of job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 23:23:28 +05)" was missed by 0:12:03.269622
+2026-01-27 22:35:32,209 - WARNING - Run time of job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-27 23:23:28 +05)" was missed by 0:12:03.269687
+2026-01-27 22:35:32,210 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-01-27 22:35:32,210 - WARNING - Sleep for 5.066659 seconds and try again... (tryings = 9, bot id = 8120786380)
+2026-01-27 22:47:31,007 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-01-27 22:47:31,009 - WARNING - Sleep for 5.099185 seconds and try again... (tryings = 10, bot id = 8120786380)
+2026-01-27 22:47:36,112 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-01-27 22:47:36,112 - WARNING - Sleep for 5.111063 seconds and try again... (tryings = 11, bot id = 8120786380)
+2026-01-27 23:04:35,224 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-01-27 23:04:35,225 - WARNING - Sleep for 4.788120 seconds and try again... (tryings = 12, bot id = 8120786380)
+2026-01-27 23:21:48,769 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-01-27 23:21:48,772 - WARNING - Sleep for 4.999290 seconds and try again... (tryings = 13, bot id = 8120786380)
+2026-01-27 23:36:57,738 - WARNING - Run time of job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 00:23:28 +05)" was missed by 0:13:28.798457
+2026-01-27 23:36:57,741 - WARNING - Run time of job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 00:23:28 +05)" was missed by 0:13:28.801295
+2026-01-27 23:36:57,741 - WARNING - Run time of job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 00:23:28 +05)" was missed by 0:13:28.801407
+2026-01-27 23:36:57,741 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-01-27 23:36:57,742 - WARNING - Sleep for 5.022039 seconds and try again... (tryings = 14, bot id = 8120786380)
+2026-01-27 23:37:02,771 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-01-27 23:37:02,773 - WARNING - Sleep for 4.869608 seconds and try again... (tryings = 15, bot id = 8120786380)
+2026-01-27 23:37:11,210 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-01-27 23:37:11,212 - WARNING - Sleep for 5.015690 seconds and try again... (tryings = 16, bot id = 8120786380)
+2026-01-27 23:37:16,235 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-01-27 23:37:16,237 - WARNING - Sleep for 4.994702 seconds and try again... (tryings = 17, bot id = 8120786380)
+2026-01-27 23:45:05,219 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-01-27 23:45:05,220 - WARNING - Sleep for 5.014952 seconds and try again... (tryings = 18, bot id = 8120786380)
+2026-01-27 23:45:21,667 - INFO - Connection established (tryings = 19, bot id = 8120786380)
+2026-01-27 23:45:21,816 - INFO - Update id=824699173 is not handled. Duration 15 ms by bot id=8120786380
+2026-01-27 23:45:22,196 - INFO - New user 5072575384 - level test required
+2026-01-27 23:45:22,209 - INFO - Update id=824699168 is handled. Duration 512 ms by bot id=8120786380
+2026-01-27 23:45:22,227 - INFO - New user 5072575384 - level test required
+2026-01-27 23:45:22,227 - INFO - Update id=824699169 is handled. Duration 430 ms by bot id=8120786380
+2026-01-27 23:47:14,681 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-01-27 23:47:14,684 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8120786380)
+2026-01-27 23:47:26,032 - INFO - Connection established (tryings = 1, bot id = 8120786380)
+2026-01-27 23:59:14,353 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-01-27 23:59:14,356 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8120786380)
+2026-01-28 00:22:12,843 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-01-28 00:22:12,847 - WARNING - Sleep for 1.261058 seconds and try again... (tryings = 1, bot id = 8120786380)
+2026-01-28 00:22:24,468 - INFO - Connection established (tryings = 2, bot id = 8120786380)
+2026-01-28 00:23:29,524 - INFO - Running job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 01:23:28 +05)" (scheduled at 2026-01-28 00:23:28.939735+05:00)
+2026-01-28 00:23:29,537 - INFO - Sent daily reminders to 0 users
+2026-01-28 00:23:29,538 - INFO - Job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 01:23:28 +05)" executed successfully
+2026-01-28 00:23:29,538 - INFO - Running job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 01:23:28 +05)" (scheduled at 2026-01-28 00:23:28.939831+05:00)
+2026-01-28 00:23:29,540 - INFO - Sent review reminders to 0 users
+2026-01-28 00:23:29,540 - INFO - Job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 01:23:28 +05)" executed successfully
+2026-01-28 00:23:29,540 - INFO - Running job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 01:23:28 +05)" (scheduled at 2026-01-28 00:23:28.939889+05:00)
+2026-01-28 00:23:29,542 - INFO - Sent word of day to 0 users
+2026-01-28 00:23:29,542 - INFO - Job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 01:23:28 +05)" executed successfully
+2026-01-28 00:39:19,054 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-01-28 00:39:19,062 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8120786380)
+2026-01-28 03:13:55,525 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-01-28 03:13:55,529 - WARNING - Sleep for 1.435064 seconds and try again... (tryings = 1, bot id = 8120786380)
+2026-01-28 03:13:55,536 - WARNING - Run time of job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 03:23:28 +05)" was missed by 0:50:26.595906
+2026-01-28 03:13:55,536 - WARNING - Run time of job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 03:23:28 +05)" was missed by 0:50:26.596567
+2026-01-28 03:13:55,536 - WARNING - Run time of job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 03:23:28 +05)" was missed by 0:50:26.596737
+2026-01-28 03:30:57,787 - WARNING - Run time of job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 04:23:28 +05)" was missed by 0:07:28.848048
+2026-01-28 03:30:57,788 - WARNING - Run time of job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 04:23:28 +05)" was missed by 0:07:28.848183
+2026-01-28 03:30:57,788 - WARNING - Run time of job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 04:23:28 +05)" was missed by 0:07:28.848697
+2026-01-28 06:11:16,435 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-01-28 06:11:16,441 - WARNING - Sleep for 1.878310 seconds and try again... (tryings = 2, bot id = 8120786380)
+2026-01-28 06:11:16,447 - WARNING - Run time of job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 06:23:28 +05)" was missed by 0:47:47.507705
+2026-01-28 06:11:16,448 - WARNING - Run time of job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 06:23:28 +05)" was missed by 0:47:47.508466
+2026-01-28 06:11:16,448 - WARNING - Run time of job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 06:23:28 +05)" was missed by 0:47:47.508794
+2026-01-28 07:00:47,736 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-01-28 07:00:47,738 - WARNING - Sleep for 2.222451 seconds and try again... (tryings = 3, bot id = 8120786380)
+2026-01-28 07:00:47,743 - WARNING - Run time of job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 07:23:28 +05)" was missed by 0:37:18.803681
+2026-01-28 07:00:47,743 - WARNING - Run time of job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 07:23:28 +05)" was missed by 0:37:18.804001
+2026-01-28 07:00:47,744 - WARNING - Run time of job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 07:23:28 +05)" was missed by 0:37:18.804002
+2026-01-28 08:57:32,139 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-01-28 08:57:32,141 - WARNING - Sleep for 3.137936 seconds and try again... (tryings = 4, bot id = 8120786380)
+2026-01-28 08:57:32,145 - WARNING - Run time of job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 09:23:28 +05)" was missed by 0:34:03.205400
+2026-01-28 08:57:32,145 - WARNING - Run time of job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 09:23:28 +05)" was missed by 0:34:03.205647
+2026-01-28 08:57:32,145 - WARNING - Run time of job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 09:23:28 +05)" was missed by 0:34:03.205831
+2026-01-28 09:12:52,642 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-01-28 09:12:52,646 - WARNING - Sleep for 4.146736 seconds and try again... (tryings = 5, bot id = 8120786380)
+2026-01-28 09:13:08,285 - INFO - Connection established (tryings = 6, bot id = 8120786380)
+2026-01-28 09:23:28,954 - INFO - Running job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 10:23:28 +05)" (scheduled at 2026-01-28 09:23:28.939735+05:00)
+2026-01-28 09:23:28,969 - INFO - Sent daily reminders to 0 users
+2026-01-28 09:23:28,969 - INFO - Job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 10:23:28 +05)" executed successfully
+2026-01-28 09:23:28,971 - INFO - Running job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 10:23:28 +05)" (scheduled at 2026-01-28 09:23:28.939831+05:00)
+2026-01-28 09:23:28,973 - INFO - Sent review reminders to 0 users
+2026-01-28 09:23:28,973 - INFO - Job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 10:23:28 +05)" executed successfully
+2026-01-28 09:23:28,973 - INFO - Running job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 10:23:28 +05)" (scheduled at 2026-01-28 09:23:28.939889+05:00)
+2026-01-28 09:23:28,974 - INFO - Sent word of day to 0 users
+2026-01-28 09:23:28,974 - INFO - Job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 10:23:28 +05)" executed successfully
+2026-01-28 10:23:28,995 - INFO - Running job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 11:23:28 +05)" (scheduled at 2026-01-28 10:23:28.939735+05:00)
+2026-01-28 10:23:29,014 - INFO - Sent daily reminders to 0 users
+2026-01-28 10:23:29,014 - INFO - Job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 11:23:28 +05)" executed successfully
+2026-01-28 10:23:29,015 - INFO - Running job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 11:23:28 +05)" (scheduled at 2026-01-28 10:23:28.939831+05:00)
+2026-01-28 10:23:29,017 - INFO - Sent review reminders to 0 users
+2026-01-28 10:23:29,017 - INFO - Job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 11:23:28 +05)" executed successfully
+2026-01-28 10:23:29,017 - INFO - Running job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 11:23:28 +05)" (scheduled at 2026-01-28 10:23:28.939889+05:00)
+2026-01-28 10:23:29,018 - INFO - Sent word of day to 0 users
+2026-01-28 10:23:29,018 - INFO - Job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 11:23:28 +05)" executed successfully
+2026-01-28 11:02:26,853 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-01-28 11:02:26,872 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8120786380)
+2026-01-28 11:02:43,331 - INFO - Connection established (tryings = 1, bot id = 8120786380)
+2026-01-28 11:23:29,183 - INFO - Running job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 12:23:28 +05)" (scheduled at 2026-01-28 11:23:28.939735+05:00)
+2026-01-28 11:23:29,206 - INFO - Sent daily reminders to 0 users
+2026-01-28 11:23:29,206 - INFO - Job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 12:23:28 +05)" executed successfully
+2026-01-28 11:23:29,206 - INFO - Running job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 12:23:28 +05)" (scheduled at 2026-01-28 11:23:28.939831+05:00)
+2026-01-28 11:23:29,209 - INFO - Sent review reminders to 0 users
+2026-01-28 11:23:29,209 - INFO - Job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 12:23:28 +05)" executed successfully
+2026-01-28 11:23:29,209 - INFO - Running job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 12:23:28 +05)" (scheduled at 2026-01-28 11:23:28.939889+05:00)
+2026-01-28 11:23:29,210 - INFO - Sent word of day to 0 users
+2026-01-28 11:23:29,210 - INFO - Job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 12:23:28 +05)" executed successfully
+2026-01-28 12:23:29,193 - INFO - Running job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 13:23:28 +05)" (scheduled at 2026-01-28 12:23:28.939735+05:00)
+2026-01-28 12:23:29,214 - INFO - Sent daily reminders to 0 users
+2026-01-28 12:23:29,215 - INFO - Job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 13:23:28 +05)" executed successfully
+2026-01-28 12:23:29,215 - INFO - Running job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 13:23:28 +05)" (scheduled at 2026-01-28 12:23:28.939831+05:00)
+2026-01-28 12:23:29,216 - INFO - Sent review reminders to 0 users
+2026-01-28 12:23:29,216 - INFO - Job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 13:23:28 +05)" executed successfully
+2026-01-28 12:23:29,217 - INFO - Running job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 13:23:28 +05)" (scheduled at 2026-01-28 12:23:28.939889+05:00)
+2026-01-28 12:23:29,218 - INFO - Sent word of day to 0 users
+2026-01-28 12:23:29,218 - INFO - Job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 13:23:28 +05)" executed successfully
+2026-01-28 12:46:05,255 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-01-28 12:46:05,264 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8120786380)
+2026-01-28 12:46:16,630 - INFO - Connection established (tryings = 1, bot id = 8120786380)
+2026-01-28 13:04:07,595 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-01-28 13:04:07,600 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8120786380)
+2026-01-28 13:04:19,031 - INFO - Connection established (tryings = 1, bot id = 8120786380)
+2026-01-28 13:23:29,020 - INFO - Running job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 14:23:28 +05)" (scheduled at 2026-01-28 13:23:28.939735+05:00)
+2026-01-28 13:23:29,037 - INFO - Sent daily reminders to 0 users
+2026-01-28 13:23:29,037 - INFO - Job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 14:23:28 +05)" executed successfully
+2026-01-28 13:23:29,039 - INFO - Running job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 14:23:28 +05)" (scheduled at 2026-01-28 13:23:28.939831+05:00)
+2026-01-28 13:23:29,041 - INFO - Sent review reminders to 0 users
+2026-01-28 13:23:29,041 - INFO - Job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 14:23:28 +05)" executed successfully
+2026-01-28 13:23:29,041 - INFO - Running job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 14:23:28 +05)" (scheduled at 2026-01-28 13:23:28.939889+05:00)
+2026-01-28 13:23:29,043 - INFO - Sent word of day to 0 users
+2026-01-28 13:23:29,043 - INFO - Job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 14:23:28 +05)" executed successfully
+2026-01-28 13:39:30,501 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-01-28 13:39:30,504 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8120786380)
+2026-01-28 13:39:41,828 - INFO - Connection established (tryings = 1, bot id = 8120786380)
+2026-01-28 14:00:24,110 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-01-28 14:00:24,112 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8120786380)
+2026-01-28 14:00:35,499 - INFO - Connection established (tryings = 1, bot id = 8120786380)
+2026-01-28 14:03:16,456 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-01-28 14:03:16,460 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8120786380)
+2026-01-28 14:03:27,946 - INFO - Connection established (tryings = 1, bot id = 8120786380)
+2026-01-28 14:20:19,146 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-01-28 14:20:19,152 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8120786380)
+2026-01-28 14:35:29,834 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-01-28 14:35:29,836 - WARNING - Sleep for 1.172355 seconds and try again... (tryings = 1, bot id = 8120786380)
+2026-01-28 14:35:29,847 - WARNING - Run time of job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 15:23:28 +05)" was missed by 0:12:00.907437
+2026-01-28 14:35:29,850 - WARNING - Run time of job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 15:23:28 +05)" was missed by 0:12:00.910120
+2026-01-28 14:35:29,851 - WARNING - Run time of job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 15:23:28 +05)" was missed by 0:12:00.911174
+2026-01-28 14:35:31,982 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Connection reset by peer]
+2026-01-28 14:35:31,982 - WARNING - Sleep for 1.361033 seconds and try again... (tryings = 2, bot id = 8120786380)
+2026-01-28 15:58:43,580 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-01-28 15:58:43,595 - WARNING - Sleep for 1.736583 seconds and try again... (tryings = 3, bot id = 8120786380)
+2026-01-28 15:58:43,607 - WARNING - Run time of job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 16:23:28 +05)" was missed by 0:35:14.667428
+2026-01-28 15:58:43,607 - WARNING - Run time of job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 16:23:28 +05)" was missed by 0:35:14.667482
+2026-01-28 15:58:43,607 - WARNING - Run time of job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 16:23:28 +05)" was missed by 0:35:14.667704
+2026-01-28 15:58:45,376 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-01-28 15:58:45,376 - WARNING - Sleep for 2.254486 seconds and try again... (tryings = 4, bot id = 8120786380)
+2026-01-28 15:58:47,641 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-01-28 15:58:47,650 - WARNING - Sleep for 2.893210 seconds and try again... (tryings = 5, bot id = 8120786380)
+2026-01-28 15:58:50,548 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-01-28 15:58:50,549 - WARNING - Sleep for 3.795964 seconds and try again... (tryings = 6, bot id = 8120786380)
+2026-01-28 15:58:54,355 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-01-28 15:58:54,356 - WARNING - Sleep for 4.890680 seconds and try again... (tryings = 7, bot id = 8120786380)
+2026-01-28 16:15:33,360 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-01-28 16:15:33,361 - WARNING - Sleep for 5.033513 seconds and try again... (tryings = 8, bot id = 8120786380)
+2026-01-28 16:17:06,635 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-01-28 16:17:06,637 - WARNING - Sleep for 4.953309 seconds and try again... (tryings = 9, bot id = 8120786380)
+2026-01-28 16:17:11,600 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-01-28 16:17:11,602 - WARNING - Sleep for 5.070567 seconds and try again... (tryings = 10, bot id = 8120786380)
+2026-01-28 16:17:16,678 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-01-28 16:17:16,681 - WARNING - Sleep for 4.948033 seconds and try again... (tryings = 11, bot id = 8120786380)
+2026-01-28 16:17:21,650 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Network is unreachable]
+2026-01-28 16:17:21,651 - WARNING - Sleep for 5.101750 seconds and try again... (tryings = 12, bot id = 8120786380)
+2026-01-28 16:17:39,040 - INFO - Connection established (tryings = 13, bot id = 8120786380)
+2026-01-28 16:23:28,948 - INFO - Running job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 17:23:28 +05)" (scheduled at 2026-01-28 16:23:28.939735+05:00)
+2026-01-28 16:23:28,971 - INFO - Sent daily reminders to 0 users
+2026-01-28 16:23:28,971 - INFO - Job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 17:23:28 +05)" executed successfully
+2026-01-28 16:23:28,972 - INFO - Running job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 17:23:28 +05)" (scheduled at 2026-01-28 16:23:28.939831+05:00)
+2026-01-28 16:23:28,974 - INFO - Sent review reminders to 0 users
+2026-01-28 16:23:28,974 - INFO - Job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 17:23:28 +05)" executed successfully
+2026-01-28 16:23:28,975 - INFO - Running job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 17:23:28 +05)" (scheduled at 2026-01-28 16:23:28.939889+05:00)
+2026-01-28 16:23:28,976 - INFO - Sent word of day to 0 users
+2026-01-28 16:23:28,976 - INFO - Job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 17:23:28 +05)" executed successfully
+2026-01-28 16:24:30,942 - INFO - Update id=824699179 is handled. Duration 1210 ms by bot id=8120786380
+2026-01-28 16:27:38,024 - INFO - Update id=824699180 is handled. Duration 880 ms by bot id=8120786380
+2026-01-28 16:27:45,292 - INFO - Update id=824699181 is handled. Duration 993 ms by bot id=8120786380
+2026-01-28 16:27:48,751 - INFO - Update id=824699182 is handled. Duration 418 ms by bot id=8120786380
+2026-01-28 16:27:53,931 - INFO - Update id=824699183 is handled. Duration 379 ms by bot id=8120786380
+2026-01-28 16:28:01,766 - INFO - Update id=824699184 is handled. Duration 706 ms by bot id=8120786380
+2026-01-28 16:28:07,568 - INFO - Update id=824699185 is handled. Duration 912 ms by bot id=8120786380
+2026-01-28 16:28:12,892 - INFO - Update id=824699186 is handled. Duration 461 ms by bot id=8120786380
+2026-01-28 16:28:16,925 - INFO - Update id=824699187 is handled. Duration 738 ms by bot id=8120786380
+2026-01-28 16:28:30,801 - INFO - Update id=824699188 is handled. Duration 1090 ms by bot id=8120786380
+2026-01-28 16:28:39,118 - INFO - Update id=824699189 is handled. Duration 1092 ms by bot id=8120786380
+2026-01-28 16:28:44,015 - INFO - Update id=824699190 is handled. Duration 360 ms by bot id=8120786380
+2026-01-28 16:28:52,250 - INFO - Update id=824699191 is handled. Duration 1175 ms by bot id=8120786380
+2026-01-28 16:28:59,166 - INFO - Update id=824699192 is handled. Duration 440 ms by bot id=8120786380
+2026-01-28 16:29:20,196 - INFO - Update id=824699193 is handled. Duration 496 ms by bot id=8120786380
+2026-01-28 16:29:29,492 - INFO - Update id=824699194 is handled. Duration 542 ms by bot id=8120786380
+2026-01-28 16:29:32,364 - INFO - Update id=824699195 is handled. Duration 790 ms by bot id=8120786380
+2026-01-28 16:29:38,228 - INFO - Update id=824699196 is handled. Duration 535 ms by bot id=8120786380
+2026-01-28 16:29:45,625 - INFO - Update id=824699197 is handled. Duration 687 ms by bot id=8120786380
+2026-01-28 16:33:29,178 - INFO - Update id=824699198 is handled. Duration 592 ms by bot id=8120786380
+2026-01-28 16:33:36,255 - INFO - Update id=824699199 is handled. Duration 740 ms by bot id=8120786380
+2026-01-28 16:33:45,094 - INFO - Update id=824699200 is handled. Duration 445 ms by bot id=8120786380
+2026-01-28 16:33:51,222 - INFO - Update id=824699201 is handled. Duration 923 ms by bot id=8120786380
+2026-01-28 16:34:01,939 - INFO - Update id=824699202 is handled. Duration 475 ms by bot id=8120786380
+2026-01-28 16:34:26,413 - INFO - Update id=824699203 is handled. Duration 1230 ms by bot id=8120786380
+2026-01-28 16:34:31,954 - INFO - Update id=824699204 is handled. Duration 770 ms by bot id=8120786380
+2026-01-28 16:34:44,000 - INFO - Update id=824699205 is handled. Duration 494 ms by bot id=8120786380
+2026-01-28 16:34:52,248 - INFO - Update id=824699206 is handled. Duration 1065 ms by bot id=8120786380
+2026-01-28 16:35:28,371 - INFO - Update id=824699207 is handled. Duration 635 ms by bot id=8120786380
+2026-01-28 16:35:38,007 - INFO - Update id=824699208 is handled. Duration 504 ms by bot id=8120786380
+2026-01-28 16:54:16,078 - INFO - Update id=824699209 is handled. Duration 1122 ms by bot id=8120786380
+2026-01-28 16:54:56,304 - INFO - [STUDY_NEW] User 989981526 пытается учить новые слова
+2026-01-28 16:54:56,316 - INFO - [STUDY_NEW] User 989981526 daily new words count: 0/20
+2026-01-28 16:54:56,614 - INFO - Update id=824699210 is handled. Duration 690 ms by bot id=8120786380
+2026-01-28 17:00:55,624 - INFO - Update id=824699211 is handled. Duration 3234 ms by bot id=8120786380
+2026-01-28 17:01:09,415 - INFO - Update id=824699212 is handled. Duration 964 ms by bot id=8120786380
+2026-01-28 17:03:06,263 - INFO - Update id=824699213 is handled. Duration 1541 ms by bot id=8120786380
+2026-01-28 17:03:20,649 - INFO - Update id=824699214 is handled. Duration 1009 ms by bot id=8120786380
+2026-01-28 17:03:27,432 - INFO - Update id=824699215 is handled. Duration 809 ms by bot id=8120786380
+2026-01-28 17:06:20,880 - INFO - Update id=824699216 is handled. Duration 753 ms by bot id=8120786380
+2026-01-28 17:06:26,814 - INFO - Update id=824699217 is handled. Duration 1028 ms by bot id=8120786380
+2026-01-28 17:06:42,178 - INFO - Update id=824699218 is handled. Duration 489 ms by bot id=8120786380
+2026-01-28 17:06:48,840 - INFO - Update id=824699219 is handled. Duration 2111 ms by bot id=8120786380
+2026-01-28 17:08:44,360 - INFO - Update id=824699220 is handled. Duration 832 ms by bot id=8120786380
+2026-01-28 17:08:49,075 - INFO - Update id=824699221 is handled. Duration 612 ms by bot id=8120786380
+2026-01-28 17:08:51,027 - INFO - Update id=824699222 is handled. Duration 1038 ms by bot id=8120786380
+2026-01-28 17:08:54,259 - INFO - Update id=824699223 is handled. Duration 336 ms by bot id=8120786380
+2026-01-28 17:08:56,640 - INFO - Update id=824699224 is handled. Duration 958 ms by bot id=8120786380
+2026-01-28 17:08:59,537 - INFO - Update id=824699225 is handled. Duration 575 ms by bot id=8120786380
+2026-01-28 17:09:01,374 - INFO - Update id=824699226 is handled. Duration 505 ms by bot id=8120786380
+2026-01-28 17:09:04,020 - INFO - Update id=824699227 is handled. Duration 749 ms by bot id=8120786380
+2026-01-28 17:09:11,994 - INFO - Update id=824699228 is handled. Duration 1494 ms by bot id=8120786380
+2026-01-28 17:09:16,280 - INFO - Update id=824699229 is handled. Duration 1204 ms by bot id=8120786380
+2026-01-28 17:09:24,070 - INFO - Update id=824699230 is handled. Duration 1786 ms by bot id=8120786380
+2026-01-28 17:09:27,186 - INFO - Update id=824699231 is handled. Duration 1122 ms by bot id=8120786380
+2026-01-28 17:09:29,160 - INFO - Update id=824699232 is handled. Duration 343 ms by bot id=8120786380
+2026-01-28 17:09:32,510 - INFO - Update id=824699233 is handled. Duration 1108 ms by bot id=8120786380
+2026-01-28 17:09:48,618 - INFO - Update id=824699234 is handled. Duration 640 ms by bot id=8120786380
+2026-01-28 17:23:28,953 - INFO - Running job "send_daily_word (trigger: interval[1 day, 0:00:00], next run at: 2026-01-29 17:23:28 +05)" (scheduled at 2026-01-28 17:23:28.938421+05:00)
+2026-01-28 17:23:28,961 - INFO - Daily word job executed
+2026-01-28 17:23:28,962 - INFO - Job "send_daily_word (trigger: interval[1 day, 0:00:00], next run at: 2026-01-29 17:23:28 +05)" executed successfully
+2026-01-28 17:23:28,962 - INFO - Running job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 18:23:28 +05)" (scheduled at 2026-01-28 17:23:28.939735+05:00)
+2026-01-28 17:23:28,973 - INFO - Sent daily reminders to 0 users
+2026-01-28 17:23:28,973 - INFO - Job "send_daily_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 18:23:28 +05)" executed successfully
+2026-01-28 17:23:28,973 - INFO - Running job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 18:23:28 +05)" (scheduled at 2026-01-28 17:23:28.939831+05:00)
+2026-01-28 17:23:28,975 - INFO - Sent review reminders to 0 users
+2026-01-28 17:23:28,975 - INFO - Job "send_review_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 18:23:28 +05)" executed successfully
+2026-01-28 17:23:28,975 - INFO - Running job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 18:23:28 +05)" (scheduled at 2026-01-28 17:23:28.939889+05:00)
+2026-01-28 17:23:28,976 - INFO - Sent word of day to 0 users
+2026-01-28 17:23:28,976 - INFO - Job "send_word_of_day_reminders (trigger: interval[1:00:00], next run at: 2026-01-28 18:23:28 +05)" executed successfully
+2026-01-28 17:23:55,261 - INFO - Update id=824699235 is handled. Duration 1435 ms by bot id=8120786380
+2026-01-28 17:27:39,530 - INFO - New user 1269125177 - level test required
+2026-01-28 17:27:39,532 - INFO - Update id=824699236 is handled. Duration 420 ms by bot id=8120786380
+2026-01-28 17:27:43,436 - INFO - User 1269125177 starting level test
+2026-01-28 17:27:44,119 - INFO - Total questions loaded: 30
+2026-01-28 17:27:44,120 - INFO - Showing question 1/30: What is the correct form? 'I ___ a student.'...
+2026-01-28 17:27:44,281 - INFO - Update id=824699237 is handled. Duration 853 ms by bot id=8120786380
+2026-01-28 17:27:47,082 - INFO - Update id=824699238 is handled. Duration 413 ms by bot id=8120786380
+2026-01-28 17:27:48,372 - INFO - Update id=824699239 is handled. Duration 528 ms by bot id=8120786380
+2026-01-28 17:27:49,559 - WARNING - Question index mismatch: 1 != 2
+2026-01-28 17:27:49,560 - INFO - Update id=824699240 is handled. Duration 1255 ms by bot id=8120786380
+2026-01-28 17:27:49,966 - INFO - Update id=824699241 is handled. Duration 434 ms by bot id=8120786380
+2026-01-28 17:27:52,062 - INFO - Update id=824699242 is handled. Duration 358 ms by bot id=8120786380
+2026-01-28 17:27:53,190 - INFO - Update id=824699243 is handled. Duration 532 ms by bot id=8120786380
+2026-01-28 17:27:55,068 - INFO - Update id=824699244 is handled. Duration 520 ms by bot id=8120786380
+2026-01-28 17:27:56,824 - INFO - Update id=824699245 is handled. Duration 771 ms by bot id=8120786380
+2026-01-28 17:27:59,167 - INFO - Update id=824699246 is handled. Duration 960 ms by bot id=8120786380
+2026-01-28 17:28:03,682 - INFO - Update id=824699247 is handled. Duration 1523 ms by bot id=8120786380
+2026-01-28 17:28:05,483 - INFO - Update id=824699248 is handled. Duration 701 ms by bot id=8120786380
+2026-01-28 17:28:07,043 - INFO - Update id=824699249 is handled. Duration 485 ms by bot id=8120786380
+2026-01-28 17:28:09,465 - INFO - Update id=824699250 is handled. Duration 975 ms by bot id=8120786380
+2026-01-28 17:28:11,424 - INFO - Update id=824699251 is handled. Duration 664 ms by bot id=8120786380
+2026-01-28 17:28:13,123 - INFO - Update id=824699252 is handled. Duration 777 ms by bot id=8120786380
+2026-01-28 17:28:19,330 - INFO - Update id=824699253 is handled. Duration 581 ms by bot id=8120786380
+2026-01-28 17:28:22,583 - INFO - Update id=824699254 is handled. Duration 945 ms by bot id=8120786380
+2026-01-28 17:28:23,851 - INFO - Update id=824699255 is handled. Duration 617 ms by bot id=8120786380
+2026-01-28 17:28:26,604 - INFO - Update id=824699256 is handled. Duration 990 ms by bot id=8120786380
+2026-01-28 17:28:27,445 - INFO - Update id=824699257 is handled. Duration 516 ms by bot id=8120786380
+2026-01-28 17:28:28,611 - INFO - Update id=824699258 is handled. Duration 529 ms by bot id=8120786380
+2026-01-28 17:28:29,712 - INFO - Update id=824699259 is handled. Duration 425 ms by bot id=8120786380
+2026-01-28 17:28:30,767 - INFO - Update id=824699260 is handled. Duration 342 ms by bot id=8120786380
+2026-01-28 17:28:33,062 - INFO - Update id=824699261 is handled. Duration 1702 ms by bot id=8120786380
+2026-01-28 17:28:34,354 - WARNING - Question index mismatch: 22 != 23
+2026-01-28 17:28:34,355 - INFO - Update id=824699262 is handled. Duration 1657 ms by bot id=8120786380
+2026-01-28 17:28:34,600 - INFO - Update id=824699263 is handled. Duration 653 ms by bot id=8120786380
+2026-01-28 17:28:36,850 - INFO - Update id=824699264 is handled. Duration 672 ms by bot id=8120786380
+2026-01-28 17:28:43,207 - INFO - Update id=824699265 is handled. Duration 4689 ms by bot id=8120786380
+2026-01-28 17:28:44,307 - INFO - Update id=824699266 is handled. Duration 782 ms by bot id=8120786380
+2026-01-28 17:28:45,870 - INFO - Update id=824699267 is handled. Duration 581 ms by bot id=8120786380
+2026-01-28 17:28:47,605 - INFO - Update id=824699268 is handled. Duration 413 ms by bot id=8120786380
+2026-01-28 17:28:49,198 - INFO - Update id=824699269 is handled. Duration 373 ms by bot id=8120786380
+2026-01-28 17:29:04,483 - INFO - Update id=824699270 is handled. Duration 446 ms by bot id=8120786380
+2026-01-28 17:29:06,179 - INFO - [STUDY_NEW] User 1269125177 пытается учить новые слова
+2026-01-28 17:29:06,186 - INFO - [STUDY_NEW] User 1269125177 daily new words count: 0/20
+2026-01-28 17:29:06,192 - WARNING - [STUDY_NEW] User 1269125177 не получил новых слов. daily_count=0, limit=20
+2026-01-28 17:29:06,194 - INFO - [STUDY_NEW] User 1269125177 диагностика: level=C1, category=general
+2026-01-28 17:29:06,217 - INFO - [STUDY_NEW] User 1269125177 статистика: level_words=5, learned=5, remaining=0
+2026-01-28 17:29:06,921 - INFO - Update id=824699271 is handled. Duration 949 ms by bot id=8120786380
+2026-01-28 17:29:09,853 - INFO - Update id=824699272 is handled. Duration 711 ms by bot id=8120786380
+2026-01-28 17:29:12,892 - INFO - Update id=824699273 is handled. Duration 1026 ms by bot id=8120786380
+2026-01-28 17:29:16,030 - INFO - Update id=824699274 is handled. Duration 465 ms by bot id=8120786380
+2026-01-28 17:29:17,383 - INFO - Update id=824699275 is handled. Duration 390 ms by bot id=8120786380
+2026-01-28 17:29:18,902 - INFO - Update id=824699276 is handled. Duration 352 ms by bot id=8120786380
+2026-01-28 17:29:20,811 - INFO - Update id=824699277 is handled. Duration 748 ms by bot id=8120786380
+2026-01-28 17:29:24,101 - INFO - 🎵 [AUDIO] Starting audio generation for word: 'ubiquitous'
+2026-01-28 17:29:25,355 - INFO - Successfully generated audio for text: ubiquitous...
+2026-01-28 17:29:25,355 - INFO - ✅ [AUDIO] Audio bytes generated successfully for word: 'ubiquitous'
+2026-01-28 17:29:25,355 - INFO - Generated audio bytes: 11520 bytes
+2026-01-28 17:29:25,990 - INFO - ✅ Audio sent successfully using BufferedInputFile for word: ubiquitous
+2026-01-28 17:29:26,735 - INFO - Update id=824699278 is handled. Duration 2659 ms by bot id=8120786380
+2026-01-28 17:29:33,938 - INFO - Update id=824699279 is handled. Duration 1054 ms by bot id=8120786380
+2026-01-28 17:29:35,618 - INFO - 🎵 [AUDIO] Starting audio generation for word: 'ubiquitous'
+2026-01-28 17:29:36,104 - INFO - Successfully generated audio for text: ubiquitous...
+2026-01-28 17:29:36,105 - INFO - ✅ [AUDIO] Audio bytes generated successfully for word: 'ubiquitous'
+2026-01-28 17:29:36,105 - INFO - Generated audio bytes: 11520 bytes
+2026-01-28 17:29:36,919 - INFO - ✅ Audio sent successfully using BufferedInputFile for word: ubiquitous
+2026-01-28 17:29:38,288 - INFO - Update id=824699280 is handled. Duration 2706 ms by bot id=8120786380
+2026-01-28 17:29:40,332 - INFO - Successfully generated audio for text: ubiquitous...
+2026-01-28 17:29:40,938 - INFO - ✅ Repeat audio sent successfully using BufferedInputFile for word: ubiquitous
+2026-01-28 17:29:40,939 - INFO - Update id=824699281 is handled. Duration 1324 ms by bot id=8120786380
+2026-01-28 17:29:45,324 - INFO - Update id=824699282 is handled. Duration 488 ms by bot id=8120786380
+2026-01-28 17:29:47,001 - INFO - Update id=824699283 is handled. Duration 444 ms by bot id=8120786380
+2026-01-28 17:29:51,333 - INFO - Update id=824699284 is handled. Duration 513 ms by bot id=8120786380
+2026-01-28 17:29:55,064 - INFO - Update id=824699285 is handled. Duration 405 ms by bot id=8120786380
+2026-01-28 17:29:56,888 - INFO - Update id=824699286 is handled. Duration 468 ms by bot id=8120786380
+2026-01-28 17:30:00,046 - INFO - Update id=824699287 is not handled. Duration 271 ms by bot id=8120786380
+2026-01-28 17:30:00,046 - ERROR - Cause exception while process update id=824699287 by bot id=8120786380
+TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+Traceback (most recent call last):
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 56, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/fsm/middleware.py", line 42, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/router.py", line 141, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        observer=observer, update_type=update_type, event=telegram_event, **data
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/telegram_bot_v2.py", line 2118, in idioms_callback
+    await callback.message.edit_text(idioms_text, parse_mode="Markdown", reply_markup=keyboard)
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/methods/base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/client/bot.py", line 498, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/client/session/base.py", line 254, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 185, in make_request
+    response = self.check_response(
+        bot=bot, method=method, status_code=resp.status, content=raw_result
+    )
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/client/session/base.py", line 120, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+2026-01-28 17:30:05,347 - INFO - Update id=824699288 is not handled. Duration 516 ms by bot id=8120786380
+2026-01-28 17:30:05,349 - ERROR - Cause exception while process update id=824699288 by bot id=8120786380
+TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+Traceback (most recent call last):
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 56, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/fsm/middleware.py", line 42, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/router.py", line 141, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        observer=observer, update_type=update_type, event=telegram_event, **data
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/telegram_bot_v2.py", line 2118, in idioms_callback
+    await callback.message.edit_text(idioms_text, parse_mode="Markdown", reply_markup=keyboard)
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/methods/base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/client/bot.py", line 498, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/client/session/base.py", line 254, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 185, in make_request
+    response = self.check_response(
+        bot=bot, method=method, status_code=resp.status, content=raw_result
+    )
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/client/session/base.py", line 120, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+2026-01-28 17:30:09,885 - INFO - Update id=824699289 is not handled. Duration 265 ms by bot id=8120786380
+2026-01-28 17:30:09,885 - ERROR - Cause exception while process update id=824699289 by bot id=8120786380
+TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+Traceback (most recent call last):
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 56, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/fsm/middleware.py", line 42, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/router.py", line 146, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/router.py", line 141, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        observer=observer, update_type=update_type, event=telegram_event, **data
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/router.py", line 166, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/telegram_bot_v2.py", line 2118, in idioms_callback
+    await callback.message.edit_text(idioms_text, parse_mode="Markdown", reply_markup=keyboard)
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/methods/base.py", line 84, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/client/bot.py", line 498, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/client/session/base.py", line 254, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/client/session/aiohttp.py", line 185, in make_request
+    response = self.check_response(
+        bot=bot, method=method, status_code=resp.status, content=raw_result
+    )
+  File "/Users/nursatsohatbek/Desktop/Telegram bot/venv/lib/python3.13/site-packages/aiogram/client/session/base.py", line 120, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+2026-01-28 17:30:13,056 - INFO - Update id=824699290 is handled. Duration 809 ms by bot id=8120786380
